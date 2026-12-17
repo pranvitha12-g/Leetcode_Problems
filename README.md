@@ -21,4 +21,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0125-valid-palindrome) |
+## Array
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0128-longest-consecutive-sequence) |
+## Hash Table
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0128-longest-consecutive-sequence) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
