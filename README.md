@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0125-valid-palindrome) |
+| [0132-palindrome-partitioning-ii](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0132-palindrome-partitioning-ii) |
 ## Array
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0132-palindrome-partitioning-ii](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0132-palindrome-partitioning-ii) |
 | [0509-fibonacci-number](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
