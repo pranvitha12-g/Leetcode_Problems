@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0128-longest-consecutive-sequence) |
+| [0133-clone-graph](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0133-clone-graph) |
 ## Union-Find
 |  |
 | ------- |
@@ -45,4 +46,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0509-fibonacci-number) |
+## Depth-First Search
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0133-clone-graph) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0133-clone-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0133-clone-graph) |
 <!---LeetCode Topics End-->
