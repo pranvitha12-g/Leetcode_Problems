@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0133-clone-graph) |
+| [0138-copy-list-with-random-pointer](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0138-copy-list-with-random-pointer) |
 ## Union-Find
 |  |
 | ------- |
@@ -65,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0134-gas-station](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0135-candy) |
+## Linked List
+|  |
+| ------- |
+| [0138-copy-list-with-random-pointer](https://github.com/pranvitha12-g/Leetcode_Problems/tree/master/0138-copy-list-with-random-pointer) |
 <!---LeetCode Topics End-->
